@@ -14,6 +14,6 @@ if isAdmin:
         print("Auth Failed!")
     
 else:
-    print("Unauthorized")
+    print("Unauthorized!")
 
     
