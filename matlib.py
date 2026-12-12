@@ -1,0 +1,8 @@
+mood = input("How you feeling? : ")
+game = input("What game would you like to play? : ")
+quality = input("How was the game btw? : ")
+studies = input("Your first exam subject? : ")
+print(f"I am feeling very {mood}")
+print(f"so I decided to play {game}")
+print(f"{game} was really {quality} to play")
+print(f"now let's focus on to {studies}")
